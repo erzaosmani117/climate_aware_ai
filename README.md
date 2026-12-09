@@ -40,30 +40,34 @@ All notebooks were run on Kaggle (GPU T4 where needed). They are numbered in the
 
 | Notebook | Purpose |
 |---|---|
-| `01_download_era5_*` | Download ERA5 hourly 2 m temperature and static fields (land–sea mask, orography) |
-| `02_preprocessing` | Convert to local time; daily Tmax, Tmin and mean temperature |
-| `03_statistics_charts` | Climatology, trends and descriptive figures |
-| `04_heatwave_labeling` | P90 thresholds and heatwave labels |
-| `05_logistic_regression` | Logistic regression and persistence baseline |
-| `06_lstm` | LSTM |
-| `07_xgboost` | XGBoost |
-| `08_tabnet` | TabNet |
-| `09_cnn_lstm` | CNN-LSTM |
-| `10_model_comparison` | Comparison of the point-wise models |
-| `11_graph_data` | Graph construction (500 land nodes, 8-neighbour edges) |
-| `12_unet` | U-Net (initial version) |
-| `13_gat`, `14_gin`, `15_dgcnn`, `16_stgnn` | Graph neural networks |
-| `18_unet_developing` | Developed U-Net (3 seeds, dropout ablation) |
-| `19_unet_figures` | Figures for the U-Net |
-| `20_feasibility_wb2` | WeatherBench 2 feasibility check; GraphCast 2020; four-hour P90 |
-| `25_wb2_other_models` | GraphCast, GenCast and Aurora versus the U-Net |
-| `29_download_era5_pressure_levels` | ERA5 z500 and T850 download |
-| `31_fourcastnet_evaluation` | FourCastNet versus the U-Net (2021–2024) |
-| `34_prepare_era5_single_levels` | ERA5 soil moisture and SST download |
-| `36_graph_unet` | Graph U-Net |
-| `37_era5_soil_moisture_sst_preprocessing` | Soil moisture and SST preprocessing |
-| `38_unet_extra_vars_dataset` | Standardized anomalies of the additional predictors |
-| `39_unet_extended` | U-Net with atmospheric predictors (3 configurations × 3 seeds) |
+| `01-download-era5-hourly-part1` | Download ERA5 hourly 2 m temperature, 1979–2001 |
+| `01-download-era5-hourly-part2b` | Download ERA5 hourly 2 m temperature, 2002–2024 (run as several versions for different periods; merged into the Kaggle dataset `era5-western-turkiye-hourly-part2`) |
+| `01-download-era5-static` | Download land–sea mask and surface geopotential |
+| `02-preprocessing` | Convert to local time; daily Tmax, Tmin and mean temperature |
+| `03-statistics-charts` | Climatology, trends and descriptive figures |
+| `04-heatwave-labeling` | P90 thresholds and heatwave labels |
+| `05-logistic-regression` | Logistic regression |
+| `06-lstm` | LSTM |
+| `07-xgboost` | XGBoost |
+| `09-cnn-lstm` | CNN-LSTM |
+| `10-models-overview` | Persistence baseline and overview of the point-wise models |
+| `11-graph-data` | Graph construction (500 land nodes, 8-neighbour edges) |
+| `12-unet` | U-Net (initial version) |
+| `13-gat`, `14-gin`, `15-dgcnn`, `16-stgnn` | Graph neural networks |
+| `17-spatial-models` | Comparison of the spatial models |
+| `18-unet-developing` | Developed U-Net (3 seeds, dropout ablation) |
+| `19-unet-figures` | Figures for the U-Net |
+| `20-feasibility-wb2` | WeatherBench 2 feasibility check; GraphCast 2020; four-hour P90 |
+| `22-neuralgcm-feasibility` | NeuralGCM feasibility check (no 2 m temperature available) |
+| `25-wb2-other-models` | GraphCast, GenCast and Aurora versus the U-Net |
+| `27-fourcastnet-forecast-extraction` | Extraction of FourCastNet v2-small 2 m temperature forecasts (NOAA/CIRA AIWP archive, 2021–2024) |
+| `29-download-era5-pressure-levels` | ERA5 z500 and T850 download |
+| `31-fourcastnet-evaluation` | FourCastNet versus the U-Net (2021–2024) |
+| `35-download-era5-soil-moisture-sst` | ERA5 soil moisture (swvl1) and SST download, 12 UTC daily, 1979–2024 (run as several versions for different periods) |
+| `36-graph-unet` | Graph U-Net |
+| `37-era5-soil-moisture-sst-preprocessing` | Soil moisture and SST preprocessing |
+| `38-unet-extra-vars-dataset` | Standardized anomalies of the additional predictors |
+| `39-unet-extended-training` | U-Net with atmospheric predictors (3 configurations × 3 seeds) |
 
 ## Data availability
 
